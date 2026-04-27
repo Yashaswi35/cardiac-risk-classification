@@ -1,0 +1,26 @@
+{
+    "id": "1E1B9980",
+    "path": "~/Downloads/Cardiac_risk_analysis/cardiac_risk_classification.R",
+    "project_path": "cardiac_risk_classification.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": true,
+    "created": 1777303406727.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "509,0",
+        "scrollLine": "474"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1777303343,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1777304837113,
+    "read_only": false,
+    "read_only_alternatives": []
+}
